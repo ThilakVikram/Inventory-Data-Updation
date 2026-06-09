@@ -39,4 +39,7 @@ def Tactical_Access_Token():
     
 def APA_Access_Token():
     return os.getenv("APA_Access_Token")
+
+def Get_Notification_Url():
+    return os.getenv("Notification_Url")
     
