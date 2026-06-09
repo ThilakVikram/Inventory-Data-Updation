@@ -5,8 +5,8 @@ from datetime import date
 def WarehouseStockModel(arrTuple):
     try:
         conn = mysql.connector.connect(
-           # host="43.205.90.46",
-            host ="localhost",  
+           host="43.205.90.46",
+            # host ="localhost",  
             user="zoho",
             password="zoho@123",
             database="PowerBI_DB"

@@ -3,6 +3,7 @@ from .accessTokenGetter import Get_Notification_Url
 import requests
 
 if(__name__ == "__main__"):
+    print("initialized")
     url = Get_Notification_Url()
     requests.get(f"{url}?wname=All Warehouse Script&status=success&detail=completed successfully")
     try:

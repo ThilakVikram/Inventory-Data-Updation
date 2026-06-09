@@ -134,7 +134,7 @@ def Tactical_API_Caller():
     "TO":str(date.today())
 }
     print(body)
-    url = "https://api.tacticalwarehousing.com/API/InventoryCount/"
+    url = "https://prod2.tacticalwarehousing.com/API/InventoryCount/"
     response = requests.post(url,headers=headers,json=body)
     if(response.status_code == 200):
         data = response.json().get("response")

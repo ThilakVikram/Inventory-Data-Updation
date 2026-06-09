@@ -23,7 +23,7 @@ def FBA_Access_Token():
 def Tactical_Access_Token():
     Tactical_Email = os.getenv("Tactical_Email")
     Tactical_Password = os.getenv("Tactical_Password")
-    url = "https://api.tacticalwarehousing.com/AccountUser/Login"
+    url = "https://prod2.tacticalwarehousing.com/AccountUser/Login"
     body = {
         "Email":f"{Tactical_Email}",
     "Password":f"{Tactical_Password}"
